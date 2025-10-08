@@ -33,10 +33,10 @@ kraji_rojstva = [
 
 @app.route("/randomOseba")
 def rndOseba():
-        imena =r.choice(dijaki)
-        priimki=r.choice(dijaki)
+        Ime =r.choice(imena)
+        Priimek=r.choice(priimki)
         starost = r.randint(18,70)
         return render_template("page2.html", naslov = "Druga stran dijaki",
-                       imenaHTML = imena, priimkiHTML = priimki, starostHTML = starost)
+                       imenaHTML = Ime, priimkiHTML = Priimek, starostHTML = starost)
 
 app.run(debug=True, port =7777)
